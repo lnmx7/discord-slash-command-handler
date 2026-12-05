@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-slash-command-handler)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Handler` `Cooldown` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Handler` `Cooldown` `Bot` `Code`
 
 ## 🚀 Setup
 1. Create a `commands` folder in your bot project and put one file per command in it, shaped like the example at the end of the code
