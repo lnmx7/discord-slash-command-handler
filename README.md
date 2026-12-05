@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-slash-command-handler)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Handler` `Cooldown` `Bot` `Code`
 
 ## 🚀 Setup
