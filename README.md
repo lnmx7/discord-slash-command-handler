@@ -2,7 +2,7 @@
 
 > Ready-made Discord.js code that loads slash commands from a commands folder (one file per command), registers them automatically and runs them with a per-user cooldown and error handling, plus an example command file.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-slash-command-handler)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-slash-command-handler)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Handler` `Cooldown` `Bot` `Code`
@@ -37,6 +37,6 @@ See [`index.js`](index.js).
 كود Discord.js جاهز لتحميل أوامر السلاش من مجلد commands (ملف لكل أمر) وتسجيلها تلقائياً وتنفيذها مع كولداون لكل مستخدم ومعالجة للأخطاء، مع مثال لملف أمر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-slash-command-handler/releases)
